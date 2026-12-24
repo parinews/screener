@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T08:12:22+00:00",
- "as_of": "2026-12-22",
+ "generated": "2026-12-24T08:09:47+00:00",
+ "as_of": "2026-12-23",
  "universe": 751,
  "sources": {
   "sp500": "State Street SPY daily holdings",
@@ -15,430 +15,430 @@
   "1D": {
    "winners": [
     {
-     "ticker": "ONDS",
-     "name": "Ondas Inc",
+     "ticker": "ANT",
+     "name": "Anthropic PBC",
      "sector": "Technology",
-     "price": 5.15,
-     "pct": 10.04
-    },
-    {
-     "ticker": "NOVT",
-     "name": "Novanta Inc",
-     "sector": "Technology",
-     "price": 143.16,
-     "pct": 9.15
-    },
-    {
-     "ticker": "CSGP",
-     "name": "COSTAR GROUP INC",
-     "sector": "Real Estate",
-     "price": 33.13,
-     "pct": 8.77
-    },
-    {
-     "ticker": "U",
-     "name": "Unity Software Inc",
-     "sector": "Technology",
-     "price": 54.13,
-     "pct": 8.39
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix Inc",
-     "sector": "Technology",
-     "price": 36.05,
-     "pct": 7.97
-    },
-    {
-     "ticker": "GM",
-     "name": "GENERAL MOTORS CO",
-     "sector": "Consumer Cyclical",
-     "price": 91.43,
-     "pct": 7.44
-    },
-    {
-     "ticker": "ADTN",
-     "name": "ADTRAN Holdings Inc",
-     "sector": "Technology",
-     "price": 7.25,
-     "pct": 7.09
-    },
-    {
-     "ticker": "NTGR",
-     "name": "NETGEAR Inc",
-     "sector": "Technology",
-     "price": 23.42,
-     "pct": 6.55
-    },
-    {
-     "ticker": "VST",
-     "name": "VISTRA CORP",
-     "sector": "Utilities",
-     "price": 148.9,
-     "pct": 6.46
-    },
-    {
-     "ticker": "RBRK",
-     "name": "Rubrik Inc",
-     "sector": "Technology",
-     "price": 139.4,
-     "pct": 6.21
-    },
-    {
-     "ticker": "NET",
-     "name": "Cloudflare Inc",
-     "sector": "Technology",
-     "price": 398.0,
-     "pct": 6.18
-    },
-    {
-     "ticker": "TWLO",
-     "name": "Twilio Inc",
-     "sector": "Technology",
-     "price": 178.33,
-     "pct": 5.58
-    },
-    {
-     "ticker": "F",
-     "name": "FORD MOTOR CO",
-     "sector": "Consumer Cyclical",
-     "price": 12.5,
-     "pct": 5.4
-    },
-    {
-     "ticker": "RDDT",
-     "name": "REDDIT INC",
-     "sector": "Communication Services",
-     "price": 113.44,
-     "pct": 5.19
-    },
-    {
-     "ticker": "FOXA",
-     "name": "FOX CORP",
-     "sector": "Communication Services",
-     "price": 71.76,
-     "pct": 4.88
-    },
-    {
-     "ticker": "FOX",
-     "name": "FOX CORP",
-     "sector": "Communication Services",
-     "price": 64.13,
-     "pct": 4.87
-    },
-    {
-     "ticker": "APPS",
-     "name": "Digital Turbine Inc",
-     "sector": "Technology",
-     "price": 8.56,
-     "pct": 4.39
-    },
-    {
-     "ticker": "GTLB",
-     "name": "Gitlab Inc",
-     "sector": "Technology",
-     "price": 53.65,
-     "pct": 4.3
-    },
-    {
-     "ticker": "HPQ",
-     "name": "HP Inc",
-     "sector": "Technology",
-     "price": 31.09,
-     "pct": 4.15
-    },
-    {
-     "ticker": "YOU",
-     "name": "Clear Secure Inc",
-     "sector": "Technology",
-     "price": 57.14,
-     "pct": 4.14
-    }
-   ],
-   "losers": [
-    {
-     "ticker": "WULF",
-     "name": "Terawulf Inc",
-     "sector": "Financial Services",
-     "price": 10.38,
-     "pct": -7.65
+     "price": 152.91,
+     "pct": 10.92
     },
     {
      "ticker": "APLD",
      "name": "Applied Digital Corp",
      "sector": "Technology",
-     "price": 11.38,
-     "pct": -7.25
+     "price": 11.58,
+     "pct": 8.43
     },
     {
-     "ticker": "CLSK",
-     "name": "Cleanspark Inc",
+     "ticker": "POWI",
+     "name": "Power Integrations Inc",
+     "sector": "Technology",
+     "price": 46.23,
+     "pct": 6.94
+    },
+    {
+     "ticker": "SHAZ",
+     "name": "SharonAI Holdings Inc",
+     "sector": "Technology",
+     "price": 31.09,
+     "pct": 6.66
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CoreWeave Inc",
+     "sector": "Technology",
+     "price": 55.74,
+     "pct": 6.64
+    },
+    {
+     "ticker": "AXTI",
+     "name": "AXT Inc",
+     "sector": "Technology",
+     "price": 36.6,
+     "pct": 5.84
+    },
+    {
+     "ticker": "WULF",
+     "name": "Terawulf Inc",
      "sector": "Financial Services",
-     "price": 5.11,
-     "pct": -7.09
+     "price": 10.48,
+     "pct": 5.65
     },
     {
-     "ticker": "MEI",
-     "name": "Methode Electronics Inc",
+     "ticker": "SMCI",
+     "name": "Super Micro Computer Inc",
      "sector": "Technology",
-     "price": 7.63,
-     "pct": -7.06
+     "price": 27.4,
+     "pct": 5.47
     },
     {
-     "ticker": "ALAB",
-     "name": "Astera Labs Inc",
+     "ticker": "COHR",
+     "name": "Coherent Corp",
      "sector": "Technology",
-     "price": 224.49,
-     "pct": -6.7
+     "price": 261.73,
+     "pct": 5.27
     },
     {
-     "ticker": "HAS",
-     "name": "HASBRO INC",
-     "sector": "Consumer Cyclical",
-     "price": 105.07,
-     "pct": -6.5
+     "ticker": "BE",
+     "name": "BLOOM ENERGY CORP A",
+     "sector": "Industrials",
+     "price": 217.51,
+     "pct": 5.07
     },
     {
-     "ticker": "CIFR",
-     "name": "Cipher Digital Inc",
+     "ticker": "ADTN",
+     "name": "ADTRAN Holdings Inc",
      "sector": "Technology",
-     "price": 7.35,
-     "pct": -6.25
+     "price": 7.22,
+     "pct": 4.64
     },
     {
-     "ticker": "PGY",
-     "name": "Pagaya Technologies Ltd",
+     "ticker": "NVDA",
+     "name": "NVIDIA Corp",
      "sector": "Technology",
-     "price": 14.94,
-     "pct": -5.38
+     "price": 140.81,
+     "pct": 4.36
     },
     {
      "ticker": "CORZ",
      "name": "Core Scientific Inc",
      "sector": "Technology",
-     "price": 11.32,
-     "pct": -5.35
+     "price": 11.37,
+     "pct": 4.12
+    },
+    {
+     "ticker": "LULU",
+     "name": "LULULEMON ATHLETICA INC",
+     "sector": "Consumer Cyclical",
+     "price": 95.47,
+     "pct": 4.1
+    },
+    {
+     "ticker": "BMNR",
+     "name": "Bitmine Immersion Technologies Inc",
+     "sector": "Financial Services",
+     "price": 13.25,
+     "pct": 4.08
+    },
+    {
+     "ticker": "CRDO",
+     "name": "Credo Technology Group Holding Ltd",
+     "sector": "Technology",
+     "price": 96.99,
+     "pct": 3.94
+    },
+    {
+     "ticker": "SN",
+     "name": "SHARKNINJA INC",
+     "sector": "Consumer Cyclical",
+     "price": 244.66,
+     "pct": 3.78
+    },
+    {
+     "ticker": "CIFR",
+     "name": "Cipher Digital Inc",
+     "sector": "Technology",
+     "price": 6.9,
+     "pct": 3.76
+    },
+    {
+     "ticker": "LUV",
+     "name": "SOUTHWEST AIRLINES CO",
+     "sector": "Industrials",
+     "price": 43.01,
+     "pct": 3.76
+    },
+    {
+     "ticker": "CEVA",
+     "name": "CEVA Inc",
+     "sector": "Technology",
+     "price": 26.43,
+     "pct": 3.73
+    }
+   ],
+   "losers": [
+    {
+     "ticker": "YEXT",
+     "name": "Yext Inc",
+     "sector": "Technology",
+     "price": 6.75,
+     "pct": -7.15
+    },
+    {
+     "ticker": "CXM",
+     "name": "Sprinklr Inc",
+     "sector": "Technology",
+     "price": 5.53,
+     "pct": -6.59
+    },
+    {
+     "ticker": "RGTI",
+     "name": "Rigetti Computing Inc",
+     "sector": "Technology",
+     "price": 10.66,
+     "pct": -6.41
+    },
+    {
+     "ticker": "YOU",
+     "name": "Clear Secure Inc",
+     "sector": "Technology",
+     "price": 52.95,
+     "pct": -5.92
     },
     {
      "ticker": "CRNC",
      "name": "Cerence Inc",
      "sector": "Technology",
-     "price": 8.59,
-     "pct": -4.93
+     "price": 7.99,
+     "pct": -5.78
     },
     {
-     "ticker": "CHTR",
-     "name": "CHARTER COMMUNICATIONS INC A",
-     "sector": "Communication Services",
-     "price": 174.92,
-     "pct": -4.89
-    },
-    {
-     "ticker": "UCTT",
-     "name": "Ultra Clean Holdings Inc",
+     "ticker": "DXC",
+     "name": "DXC Technology Co",
      "sector": "Technology",
-     "price": 39.16,
-     "pct": -4.88
+     "price": 14.11,
+     "pct": -5.24
     },
     {
-     "ticker": "HUT",
-     "name": "Hut 8 Corp",
-     "sector": "Financial Services",
-     "price": 60.82,
-     "pct": -4.83
-    },
-    {
-     "ticker": "ACMR",
-     "name": "ACM Research Inc",
+     "ticker": "RPD",
+     "name": "Rapid7 Inc",
      "sector": "Technology",
-     "price": 39.53,
-     "pct": -4.82
+     "price": 19.19,
+     "pct": -4.95
     },
     {
-     "ticker": "IREN",
-     "name": "IREN Ltd",
-     "sector": "Financial Services",
-     "price": 13.5,
-     "pct": -4.8
-    },
-    {
-     "ticker": "TGT",
-     "name": "TARGET CORP",
-     "sector": "Consumer Defensive",
-     "price": 159.19,
-     "pct": -4.58
-    },
-    {
-     "ticker": "RIOT",
-     "name": "Riot Platforms Inc",
-     "sector": "Financial Services",
-     "price": 17.55,
-     "pct": -4.57
-    },
-    {
-     "ticker": "WOLF",
-     "name": "Wolfspeed Inc",
+     "ticker": "IONQ",
+     "name": "IonQ Inc",
      "sector": "Technology",
-     "price": 29.04,
-     "pct": -4.47
+     "price": 31.21,
+     "pct": -4.56
     },
     {
-     "ticker": "MANH",
-     "name": "Manhattan Associates Inc",
+     "ticker": "QBTS",
+     "name": "D-Wave Quantum Inc",
      "sector": "Technology",
-     "price": 231.3,
-     "pct": -4.32
+     "price": 8.97,
+     "pct": -4.42
     },
     {
-     "ticker": "CLX",
-     "name": "CLOROX COMPANY",
-     "sector": "Consumer Defensive",
-     "price": 104.45,
-     "pct": -4.32
+     "ticker": "EVLV",
+     "name": "Evolv Technologies Holdings Inc",
+     "sector": "Industrials",
+     "price": 5.9,
+     "pct": -4.22
+    },
+    {
+     "ticker": "APPS",
+     "name": "Digital Turbine Inc",
+     "sector": "Technology",
+     "price": 7.99,
+     "pct": -4.2
+    },
+    {
+     "ticker": "SPT",
+     "name": "Sprout Social Inc",
+     "sector": "Technology",
+     "price": 8.87,
+     "pct": -4.11
+    },
+    {
+     "ticker": "FRSH",
+     "name": "Freshworks Inc",
+     "sector": "Technology",
+     "price": 10.26,
+     "pct": -4.11
+    },
+    {
+     "ticker": "INFQ",
+     "name": "Infleqtion Inc",
+     "sector": "Technology",
+     "price": 9.11,
+     "pct": -3.8
+    },
+    {
+     "ticker": "QUBT",
+     "name": "Quantum Computing Inc",
+     "sector": "Technology",
+     "price": 5.51,
+     "pct": -3.76
+    },
+    {
+     "ticker": "KD",
+     "name": "Kyndryl Holdings Inc",
+     "sector": "Technology",
+     "price": 16.78,
+     "pct": -3.51
+    },
+    {
+     "ticker": "ZETA",
+     "name": "Zeta Global Holdings Corp",
+     "sector": "Technology",
+     "price": 36.8,
+     "pct": -3.29
+    },
+    {
+     "ticker": "ASAN",
+     "name": "Asana Inc",
+     "sector": "Technology",
+     "price": 7.37,
+     "pct": -3.28
+    },
+    {
+     "ticker": "SEDG",
+     "name": "SolarEdge Technologies Inc",
+     "sector": "Technology",
+     "price": 20.2,
+     "pct": -3.26
+    },
+    {
+     "ticker": "NABL",
+     "name": "N-able Inc/US",
+     "sector": "Technology",
+     "price": 5.14,
+     "pct": -3.2
     }
    ]
   },
   "1W": {
    "winners": [
     {
+     "ticker": "MEI",
+     "name": "Methode Electronics Inc",
+     "sector": "Technology",
+     "price": 7.58,
+     "pct": 33.69
+    },
+    {
      "ticker": "WOLF",
      "name": "Wolfspeed Inc",
      "sector": "Technology",
-     "price": 29.04,
-     "pct": 60.98
-    },
-    {
-     "ticker": "SHAZ",
-     "name": "SharonAI Holdings Inc",
-     "sector": "Technology",
-     "price": 31.69,
-     "pct": 40.16
+     "price": 27.16,
+     "pct": 25.51
     },
     {
      "ticker": "RBRK",
      "name": "Rubrik Inc",
      "sector": "Technology",
-     "price": 139.4,
-     "pct": 40.03
+     "price": 141.25,
+     "pct": 24.47
     },
     {
-     "ticker": "CRWV",
-     "name": "CoreWeave Inc",
-     "sector": "Technology",
-     "price": 54.86,
-     "pct": 38.71
+     "ticker": "BMNR",
+     "name": "Bitmine Immersion Technologies Inc",
+     "sector": "Financial Services",
+     "price": 13.25,
+     "pct": 24.3
     },
     {
-     "ticker": "CBRS",
-     "name": "Cerebras Systems Inc",
-     "sector": "Technology",
-     "price": 141.38,
-     "pct": 38.57
-    },
-    {
-     "ticker": "ONDS",
-     "name": "Ondas Inc",
-     "sector": "Technology",
-     "price": 5.15,
-     "pct": 38.44
-    },
-    {
-     "ticker": "MEI",
-     "name": "Methode Electronics Inc",
-     "sector": "Technology",
-     "price": 7.63,
-     "pct": 37.23
-    },
-    {
-     "ticker": "AEHR",
-     "name": "Aehr Test Systems",
-     "sector": "Technology",
-     "price": 57.82,
-     "pct": 33.63
-    },
-    {
-     "ticker": "JBL",
-     "name": "Jabil Inc",
-     "sector": "Technology",
-     "price": 311.46,
-     "pct": 33.4
-    },
-    {
-     "ticker": "QNT",
-     "name": "Quantinuum Inc",
-     "sector": "Technology",
-     "price": 67.0,
-     "pct": 31.92
-    },
-    {
-     "ticker": "AMBQ",
-     "name": "Ambiq Micro Inc",
-     "sector": "Technology",
-     "price": 53.19,
-     "pct": 31.01
+     "ticker": "KODK",
+     "name": "Eastman Kodak Co",
+     "sector": "Industrials",
+     "price": 10.69,
+     "pct": 20.52
     },
     {
      "ticker": "ADTN",
      "name": "ADTRAN Holdings Inc",
      "sector": "Technology",
-     "price": 7.25,
-     "pct": 29.0
-    },
-    {
-     "ticker": "RGTI",
-     "name": "Rigetti Computing Inc",
-     "sector": "Technology",
-     "price": 12.78,
-     "pct": 28.06
-    },
-    {
-     "ticker": "P",
-     "name": "Everpure Inc",
-     "sector": "Technology",
-     "price": 137.17,
-     "pct": 27.93
-    },
-    {
-     "ticker": "NET",
-     "name": "Cloudflare Inc",
-     "sector": "Technology",
-     "price": 398.0,
-     "pct": 27.75
-    },
-    {
-     "ticker": "IONQ",
-     "name": "IonQ Inc",
-     "sector": "Technology",
-     "price": 36.23,
-     "pct": 27.57
-    },
-    {
-     "ticker": "AXTI",
-     "name": "AXT Inc",
-     "sector": "Technology",
-     "price": 40.7,
-     "pct": 25.58
+     "price": 7.22,
+     "pct": 19.34
     },
     {
      "ticker": "SMCI",
      "name": "Super Micro Computer Inc",
      "sector": "Technology",
-     "price": 26.45,
-     "pct": 24.76
+     "price": 27.4,
+     "pct": 18.92
     },
     {
-     "ticker": "TTMI",
-     "name": "TTM Technologies Inc",
+     "ticker": "CALX",
+     "name": "Calix Inc",
      "sector": "Technology",
-     "price": 74.77,
-     "pct": 24.72
+     "price": 37.34,
+     "pct": 18.54
     },
     {
-     "ticker": "FEIM",
-     "name": "Frequency Electronics Inc",
+     "ticker": "CRWV",
+     "name": "CoreWeave Inc",
      "sector": "Technology",
-     "price": 104.42,
-     "pct": 24.65
+     "price": 55.74,
+     "pct": 18.19
+    },
+    {
+     "ticker": "RDDT",
+     "name": "REDDIT INC",
+     "sector": "Communication Services",
+     "price": 115.46,
+     "pct": 18.01
+    },
+    {
+     "ticker": "HOOD",
+     "name": "ROBINHOOD MARKETS INC A",
+     "sector": "Financial Services",
+     "price": 75.76,
+     "pct": 17.28
+    },
+    {
+     "ticker": "LIF",
+     "name": "Life360 Inc",
+     "sector": "Technology",
+     "price": 40.51,
+     "pct": 17.08
+    },
+    {
+     "ticker": "ATEN",
+     "name": "A10 Networks Inc",
+     "sector": "Technology",
+     "price": 46.48,
+     "pct": 17.05
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic PBC",
+     "sector": "Technology",
+     "price": 152.91,
+     "pct": 16.37
+    },
+    {
+     "ticker": "QNT",
+     "name": "Quantinuum Inc",
+     "sector": "Technology",
+     "price": 62.59,
+     "pct": 15.89
+    },
+    {
+     "ticker": "P",
+     "name": "Everpure Inc",
+     "sector": "Technology",
+     "price": 139.19,
+     "pct": 14.88
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet Inc",
+     "sector": "Technology",
+     "price": 199.41,
+     "pct": 14.52
+    },
+    {
+     "ticker": "MSTR",
+     "name": "Strategy Inc",
+     "sector": "Technology",
+     "price": 61.41,
+     "pct": 14.51
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA Corp",
+     "sector": "Technology",
+     "price": 140.81,
+     "pct": 14.22
+    },
+    {
+     "ticker": "NTAP",
+     "name": "NetApp Inc",
+     "sector": "Technology",
+     "price": 202.83,
+     "pct": 14.19
     }
    ],
    "losers": [
@@ -446,141 +446,141 @@
      "ticker": "PRGS",
      "name": "Progress Software Corp",
      "sector": "Technology",
-     "price": 29.52,
-     "pct": -20.28
+     "price": 29.75,
+     "pct": -18.72
     },
     {
      "ticker": "LEN",
      "name": "LENNAR CORP A",
      "sector": "Consumer Cyclical",
-     "price": 62.88,
-     "pct": -13.72
+     "price": 63.32,
+     "pct": -9.45
+    },
+    {
+     "ticker": "CDNS",
+     "name": "Cadence Design Systems Inc",
+     "sector": "Technology",
+     "price": 278.68,
+     "pct": -9.29
     },
     {
      "ticker": "HAS",
      "name": "HASBRO INC",
      "sector": "Consumer Cyclical",
-     "price": 105.07,
-     "pct": -10.75
+     "price": 107.45,
+     "pct": -8.86
     },
     {
-     "ticker": "DHI",
-     "name": "DR HORTON INC",
-     "sector": "Consumer Cyclical",
-     "price": 128.23,
-     "pct": -7.86
-    },
-    {
-     "ticker": "SPT",
-     "name": "Sprout Social Inc",
+     "ticker": "SNPS",
+     "name": "Synopsys Inc",
      "sector": "Technology",
-     "price": 9.28,
-     "pct": -7.85
+     "price": 422.41,
+     "pct": -6.36
     },
     {
-     "ticker": "PAR",
-     "name": "PAR Technology Corp",
+     "ticker": "YEXT",
+     "name": "Yext Inc",
      "sector": "Technology",
-     "price": 20.32,
-     "pct": -7.8
+     "price": 6.75,
+     "pct": -5.73
     },
     {
-     "ticker": "WY",
-     "name": "WEYERHAEUSER CO",
-     "sector": "Real Estate",
-     "price": 18.72,
-     "pct": -7.05
-    },
-    {
-     "ticker": "PFE",
-     "name": "PFIZER INC",
-     "sector": "Healthcare",
-     "price": 26.11,
-     "pct": -6.62
-    },
-    {
-     "ticker": "ACN",
-     "name": "Accenture PLC",
+     "ticker": "FIG",
+     "name": "Figma Inc",
      "sector": "Technology",
-     "price": 218.71,
-     "pct": -6.51
+     "price": 14.11,
+     "pct": -5.3
     },
     {
-     "ticker": "MKC",
-     "name": "MCCORMICK + CO NON VTG SHRS",
-     "sector": "Consumer Defensive",
-     "price": 45.56,
-     "pct": -6.47
-    },
-    {
-     "ticker": "PHM",
-     "name": "PULTEGROUP INC",
-     "sector": "Consumer Cyclical",
-     "price": 112.0,
-     "pct": -6.35
-    },
-    {
-     "ticker": "NKE",
-     "name": "NIKE INC",
-     "sector": "Consumer Cyclical",
-     "price": 32.39,
-     "pct": -6.17
-    },
-    {
-     "ticker": "HUBS",
-     "name": "HubSpot Inc",
+     "ticker": "MKSI",
+     "name": "MKS Inc",
      "sector": "Technology",
-     "price": 160.94,
-     "pct": -6.13
+     "price": 194.63,
+     "pct": -5.21
+    },
+    {
+     "ticker": "SNDK",
+     "name": "Sandisk Corp",
+     "sector": "Technology",
+     "price": 87.32,
+     "pct": -5.1
     },
     {
      "ticker": "CLX",
      "name": "CLOROX COMPANY",
      "sector": "Consumer Defensive",
-     "price": 104.45,
-     "pct": -6.05
+     "price": 103.7,
+     "pct": -5.1
+    },
+    {
+     "ticker": "FICO",
+     "name": "Fair Isaac Corp",
+     "sector": "Technology",
+     "price": 625.23,
+     "pct": -4.98
     },
     {
      "ticker": "BSY",
      "name": "Bentley Systems Inc",
      "sector": "Technology",
-     "price": 37.51,
-     "pct": -5.87
+     "price": 36.81,
+     "pct": -4.83
     },
     {
-     "ticker": "INCY",
-     "name": "INCYTE CORP",
-     "sector": "Healthcare",
-     "price": 116.26,
-     "pct": -5.83
+     "ticker": "TER",
+     "name": "Teradyne Inc",
+     "sector": "Technology",
+     "price": 226.39,
+     "pct": -4.75
     },
     {
-     "ticker": "HSY",
-     "name": "HERSHEY CO/THE",
-     "sector": "Consumer Defensive",
-     "price": 167.93,
-     "pct": -5.81
-    },
-    {
-     "ticker": "IP",
-     "name": "INTERNATIONAL PAPER CO",
-     "sector": "Consumer Cyclical",
-     "price": 28.82,
-     "pct": -5.69
+     "ticker": "AIP",
+     "name": "Arteris Inc",
+     "sector": "Technology",
+     "price": 18.93,
+     "pct": -4.39
     },
     {
      "ticker": "FRSH",
      "name": "Freshworks Inc",
      "sector": "Technology",
-     "price": 10.65,
-     "pct": -5.42
+     "price": 10.26,
+     "pct": -4.38
     },
     {
-     "ticker": "DAKT",
-     "name": "Daktronics Inc",
+     "ticker": "MU",
+     "name": "Micron Technology Inc",
      "sector": "Technology",
-     "price": 14.16,
-     "pct": -5.41
+     "price": 771.03,
+     "pct": -3.84
+    },
+    {
+     "ticker": "IPGP",
+     "name": "IPG Photonics Corp",
+     "sector": "Technology",
+     "price": 66.39,
+     "pct": -3.78
+    },
+    {
+     "ticker": "KLIC",
+     "name": "Kulicke & Soffa Industries Inc",
+     "sector": "Technology",
+     "price": 57.12,
+     "pct": -3.53
+    },
+    {
+     "ticker": "HUBS",
+     "name": "HubSpot Inc",
+     "sector": "Technology",
+     "price": 156.91,
+     "pct": -3.51
+    },
+    {
+     "ticker": "VECO",
+     "name": "Veeco Instruments Inc",
+     "sector": "Technology",
+     "price": 37.07,
+     "pct": -3.46
     }
    ]
   },
@@ -590,283 +590,283 @@
      "ticker": "FEIM",
      "name": "Frequency Electronics Inc",
      "sector": "Technology",
-     "price": 104.42,
-     "pct": 77.31
+     "price": 100.14,
+     "pct": 64.87
     },
     {
      "ticker": "WOLF",
      "name": "Wolfspeed Inc",
      "sector": "Technology",
-     "price": 29.04,
-     "pct": 53.0
-    },
-    {
-     "ticker": "SHAZ",
-     "name": "SharonAI Holdings Inc",
-     "sector": "Technology",
-     "price": 31.69,
-     "pct": 46.92
-    },
-    {
-     "ticker": "CBRS",
-     "name": "Cerebras Systems Inc",
-     "sector": "Technology",
-     "price": 141.38,
-     "pct": 43.85
+     "price": 27.16,
+     "pct": 38.57
     },
     {
      "ticker": "LSCC",
      "name": "Lattice Semiconductor Corp",
      "sector": "Technology",
-     "price": 190.08,
-     "pct": 35.84
-    },
-    {
-     "ticker": "KODK",
-     "name": "Eastman Kodak Co",
-     "sector": "Industrials",
-     "price": 10.2,
-     "pct": 33.33
-    },
-    {
-     "ticker": "QNT",
-     "name": "Quantinuum Inc",
-     "sector": "Technology",
-     "price": 67.0,
-     "pct": 32.75
-    },
-    {
-     "ticker": "SITM",
-     "name": "SiTime Corp",
-     "sector": "Technology",
-     "price": 172.34,
-     "pct": 32.48
-    },
-    {
-     "ticker": "JBL",
-     "name": "Jabil Inc",
-     "sector": "Technology",
-     "price": 311.46,
-     "pct": 31.72
+     "price": 183.9,
+     "pct": 31.89
     },
     {
      "ticker": "SKYD",
      "name": "SKYDANCE CORP",
      "sector": "\u2014",
-     "price": 8.44,
-     "pct": 31.06
+     "price": 8.48,
+     "pct": 31.47
     },
     {
-     "ticker": "ADTN",
-     "name": "ADTRAN Holdings Inc",
-     "sector": "Technology",
-     "price": 7.25,
-     "pct": 30.87
+     "ticker": "KODK",
+     "name": "Eastman Kodak Co",
+     "sector": "Industrials",
+     "price": 10.69,
+     "pct": 30.37
     },
     {
-     "ticker": "AVGO",
-     "name": "Broadcom Inc",
+     "ticker": "SHAZ",
+     "name": "SharonAI Holdings Inc",
      "sector": "Technology",
-     "price": 399.79,
-     "pct": 29.11
+     "price": 31.09,
+     "pct": 29.81
     },
     {
      "ticker": "ANT",
      "name": "Anthropic PBC",
      "sector": "Technology",
-     "price": 148.5,
-     "pct": 28.37
-    },
-    {
-     "ticker": "ORCL",
-     "name": "Oracle Corp",
-     "sector": "Technology",
-     "price": 120.98,
-     "pct": 27.62
-    },
-    {
-     "ticker": "APP",
-     "name": "APPLOVIN CORP",
-     "sector": "Communication Services",
-     "price": 496.16,
-     "pct": 27.53
-    },
-    {
-     "ticker": "P",
-     "name": "Everpure Inc",
-     "sector": "Technology",
-     "price": 137.17,
-     "pct": 26.77
-    },
-    {
-     "ticker": "ONDS",
-     "name": "Ondas Inc",
-     "sector": "Technology",
-     "price": 5.15,
-     "pct": 26.54
+     "price": 152.91,
+     "pct": 29.07
     },
     {
      "ticker": "RBRK",
      "name": "Rubrik Inc",
      "sector": "Technology",
-     "price": 139.4,
-     "pct": 26.19
+     "price": 141.25,
+     "pct": 28.91
     },
     {
-     "ticker": "AEHR",
-     "name": "Aehr Test Systems",
+     "ticker": "AVGO",
+     "name": "Broadcom Inc",
      "sector": "Technology",
-     "price": 57.82,
+     "price": 399.65,
+     "pct": 26.56
+    },
+    {
+     "ticker": "JBL",
+     "name": "Jabil Inc",
+     "sector": "Technology",
+     "price": 302.65,
      "pct": 26.0
+    },
+    {
+     "ticker": "ATEN",
+     "name": "A10 Networks Inc",
+     "sector": "Technology",
+     "price": 46.48,
+     "pct": 23.58
+    },
+    {
+     "ticker": "CBRS",
+     "name": "Cerebras Systems Inc",
+     "sector": "Technology",
+     "price": 130.3,
+     "pct": 22.9
+    },
+    {
+     "ticker": "P",
+     "name": "Everpure Inc",
+     "sector": "Technology",
+     "price": 139.19,
+     "pct": 22.87
+    },
+    {
+     "ticker": "RDDT",
+     "name": "REDDIT INC",
+     "sector": "Communication Services",
+     "price": 115.46,
+     "pct": 19.91
     },
     {
      "ticker": "FLEX",
      "name": "Flex Ltd",
      "sector": "Technology",
-     "price": 87.51,
-     "pct": 25.82
+     "price": 85.27,
+     "pct": 18.99
+    },
+    {
+     "ticker": "ANET",
+     "name": "Arista Networks Inc",
+     "sector": "Technology",
+     "price": 231.83,
+     "pct": 18.89
+    },
+    {
+     "ticker": "ADTN",
+     "name": "ADTRAN Holdings Inc",
+     "sector": "Technology",
+     "price": 7.22,
+     "pct": 18.75
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CoreWeave Inc",
+     "sector": "Technology",
+     "price": 55.74,
+     "pct": 18.75
+    },
+    {
+     "ticker": "ORCL",
+     "name": "Oracle Corp",
+     "sector": "Technology",
+     "price": 117.82,
+     "pct": 18.59
+    },
+    {
+     "ticker": "RMBS",
+     "name": "Rambus Inc",
+     "sector": "Technology",
+     "price": 96.78,
+     "pct": 18.11
     }
    ],
    "losers": [
     {
-     "ticker": "PRGS",
-     "name": "Progress Software Corp",
-     "sector": "Technology",
-     "price": 29.52,
-     "pct": -23.3
-    },
-    {
      "ticker": "MEI",
      "name": "Methode Electronics Inc",
      "sector": "Technology",
-     "price": 7.63,
-     "pct": -21.5
+     "price": 7.58,
+     "pct": -25.47
     },
     {
-     "ticker": "PLAB",
-     "name": "Photronics Inc",
+     "ticker": "PRGS",
+     "name": "Progress Software Corp",
      "sector": "Technology",
-     "price": 19.79,
-     "pct": -20.97
+     "price": 29.75,
+     "pct": -21.46
     },
     {
      "ticker": "LEN",
      "name": "LENNAR CORP A",
      "sector": "Consumer Cyclical",
-     "price": 62.88,
-     "pct": -19.97
-    },
-    {
-     "ticker": "DAKT",
-     "name": "Daktronics Inc",
-     "sector": "Technology",
-     "price": 14.16,
-     "pct": -17.82
-    },
-    {
-     "ticker": "FIG",
-     "name": "Figma Inc",
-     "sector": "Technology",
-     "price": 14.47,
-     "pct": -16.12
-    },
-    {
-     "ticker": "FRSH",
-     "name": "Freshworks Inc",
-     "sector": "Technology",
-     "price": 10.65,
-     "pct": -15.61
-    },
-    {
-     "ticker": "PAR",
-     "name": "PAR Technology Corp",
-     "sector": "Technology",
-     "price": 20.32,
-     "pct": -15.4
+     "price": 63.32,
+     "pct": -20.07
     },
     {
      "ticker": "KVYO",
      "name": "Klaviyo Inc",
      "sector": "Technology",
-     "price": 19.24,
-     "pct": -15.17
+     "price": 18.71,
+     "pct": -19.8
     },
     {
-     "ticker": "VYX",
-     "name": "NCR Voyix Corp",
+     "ticker": "FRSH",
+     "name": "Freshworks Inc",
      "sector": "Technology",
-     "price": 8.27,
-     "pct": -14.92
+     "price": 10.26,
+     "pct": -17.46
     },
     {
-     "ticker": "ASAN",
-     "name": "Asana Inc",
+     "ticker": "FIG",
+     "name": "Figma Inc",
      "sector": "Technology",
-     "price": 7.63,
-     "pct": -14.75
-    },
-    {
-     "ticker": "INTA",
-     "name": "Intapp Inc",
-     "sector": "Technology",
-     "price": 40.95,
-     "pct": -14.01
-    },
-    {
-     "ticker": "DHI",
-     "name": "DR HORTON INC",
-     "sector": "Consumer Cyclical",
-     "price": 128.23,
-     "pct": -13.94
-    },
-    {
-     "ticker": "BMY",
-     "name": "BRISTOL MYERS SQUIBB CO",
-     "sector": "Healthcare",
-     "price": 55.75,
-     "pct": -13.82
-    },
-    {
-     "ticker": "HUBS",
-     "name": "HubSpot Inc",
-     "sector": "Technology",
-     "price": 160.94,
-     "pct": -13.71
+     "price": 14.11,
+     "pct": -17.29
     },
     {
      "ticker": "SPT",
      "name": "Sprout Social Inc",
      "sector": "Technology",
-     "price": 9.28,
-     "pct": -13.67
+     "price": 8.87,
+     "pct": -17.18
     },
     {
-     "ticker": "APLD",
-     "name": "Applied Digital Corp",
+     "ticker": "ASAN",
+     "name": "Asana Inc",
      "sector": "Technology",
-     "price": 11.38,
-     "pct": -13.66
+     "price": 7.37,
+     "pct": -15.58
+    },
+    {
+     "ticker": "DAKT",
+     "name": "Daktronics Inc",
+     "sector": "Technology",
+     "price": 14.37,
+     "pct": -14.16
+    },
+    {
+     "ticker": "YEXT",
+     "name": "Yext Inc",
+     "sector": "Technology",
+     "price": 6.75,
+     "pct": -13.68
+    },
+    {
+     "ticker": "CXM",
+     "name": "Sprinklr Inc",
+     "sector": "Technology",
+     "price": 5.53,
+     "pct": -13.19
+    },
+    {
+     "ticker": "AAOI",
+     "name": "Applied Optoelectronics Inc",
+     "sector": "Technology",
+     "price": 32.34,
+     "pct": -12.64
+    },
+    {
+     "ticker": "HUBS",
+     "name": "HubSpot Inc",
+     "sector": "Technology",
+     "price": 156.91,
+     "pct": -12.42
+    },
+    {
+     "ticker": "MSTR",
+     "name": "Strategy Inc",
+     "sector": "Technology",
+     "price": 61.41,
+     "pct": -12.4
+    },
+    {
+     "ticker": "TTWO",
+     "name": "TAKE TWO INTERACTIVE SOFTWRE",
+     "sector": "Communication Services",
+     "price": 211.3,
+     "pct": -12.15
+    },
+    {
+     "ticker": "PAR",
+     "name": "PAR Technology Corp",
+     "sector": "Technology",
+     "price": 20.77,
+     "pct": -11.92
     },
     {
      "ticker": "CRM",
      "name": "Salesforce Inc",
      "sector": "Technology",
-     "price": 155.35,
-     "pct": -13.55
+     "price": 153.8,
+     "pct": -11.75
     },
     {
-     "ticker": "JKHY",
-     "name": "JACK HENRY + ASSOCIATES INC",
+     "ticker": "LYB",
+     "name": "LYONDELLBASELL INDU",
+     "sector": "Basic Materials",
+     "price": 46.8,
+     "pct": -11.7
+    },
+    {
+     "ticker": "BSY",
+     "name": "Bentley Systems Inc",
      "sector": "Technology",
-     "price": 151.36,
-     "pct": -12.5
+     "price": 36.81,
+     "pct": -11.64
     },
     {
-     "ticker": "PHM",
-     "name": "PULTEGROUP INC",
-     "sector": "Consumer Cyclical",
-     "price": 112.0,
-     "pct": -12.45
+     "ticker": "MANH",
+     "name": "Manhattan Associates Inc",
+     "sector": "Technology",
+     "price": 227.1,
+     "pct": -11.52
     }
    ]
   },
@@ -876,141 +876,141 @@
      "ticker": "QNT",
      "name": "Quantinuum Inc",
      "sector": "Technology",
-     "price": 67.0,
-     "pct": 139.63
-    },
-    {
-     "ticker": "FEIM",
-     "name": "Frequency Electronics Inc",
-     "sector": "Technology",
-     "price": 104.42,
-     "pct": 73.11
-    },
-    {
-     "ticker": "LSCC",
-     "name": "Lattice Semiconductor Corp",
-     "sector": "Technology",
-     "price": 190.08,
-     "pct": 71.37
-    },
-    {
-     "ticker": "ADTN",
-     "name": "ADTRAN Holdings Inc",
-     "sector": "Technology",
-     "price": 7.25,
-     "pct": 63.29
-    },
-    {
-     "ticker": "CBRS",
-     "name": "Cerebras Systems Inc",
-     "sector": "Technology",
-     "price": 141.38,
-     "pct": 62.58
-    },
-    {
-     "ticker": "IONQ",
-     "name": "IonQ Inc",
-     "sector": "Technology",
-     "price": 36.23,
-     "pct": 59.53
-    },
-    {
-     "ticker": "RGTI",
-     "name": "Rigetti Computing Inc",
-     "sector": "Technology",
-     "price": 12.78,
-     "pct": 58.56
-    },
-    {
-     "ticker": "NTSK",
-     "name": "Netskope Inc",
-     "sector": "Technology",
-     "price": 38.73,
-     "pct": 56.17
-    },
-    {
-     "ticker": "SHAZ",
-     "name": "SharonAI Holdings Inc",
-     "sector": "Technology",
-     "price": 31.69,
-     "pct": 54.28
+     "price": 62.59,
+     "pct": 108.63
     },
     {
      "ticker": "ANT",
      "name": "Anthropic PBC",
      "sector": "Technology",
-     "price": 148.5,
-     "pct": 52.82
+     "price": 152.91,
+     "pct": 74.48
     },
     {
-     "ticker": "EVLV",
-     "name": "Evolv Technologies Holdings Inc",
-     "sector": "Industrials",
-     "price": 5.93,
-     "pct": 51.66
+     "ticker": "FEIM",
+     "name": "Frequency Electronics Inc",
+     "sector": "Technology",
+     "price": 100.14,
+     "pct": 71.91
+    },
+    {
+     "ticker": "ADTN",
+     "name": "ADTRAN Holdings Inc",
+     "sector": "Technology",
+     "price": 7.22,
+     "pct": 62.98
+    },
+    {
+     "ticker": "LSCC",
+     "name": "Lattice Semiconductor Corp",
+     "sector": "Technology",
+     "price": 183.9,
+     "pct": 62.82
+    },
+    {
+     "ticker": "SHAZ",
+     "name": "SharonAI Holdings Inc",
+     "sector": "Technology",
+     "price": 31.09,
+     "pct": 60.18
     },
     {
      "ticker": "FTNT",
      "name": "Fortinet Inc",
      "sector": "Technology",
-     "price": 195.13,
-     "pct": 48.43
+     "price": 199.41,
+     "pct": 52.11
     },
     {
-     "ticker": "AXON",
-     "name": "AXON ENTERPRISE INC",
+     "ticker": "NTSK",
+     "name": "Netskope Inc",
+     "sector": "Technology",
+     "price": 39.02,
+     "pct": 51.12
+    },
+    {
+     "ticker": "EVLV",
+     "name": "Evolv Technologies Holdings Inc",
      "sector": "Industrials",
-     "price": 445.76,
-     "pct": 45.21
-    },
-    {
-     "ticker": "QBTS",
-     "name": "D-Wave Quantum Inc",
-     "sector": "Technology",
-     "price": 10.49,
-     "pct": 43.5
-    },
-    {
-     "ticker": "INFQ",
-     "name": "Infleqtion Inc",
-     "sector": "Technology",
-     "price": 10.45,
-     "pct": 43.15
-    },
-    {
-     "ticker": "FFIV",
-     "name": "F5 Inc",
-     "sector": "Technology",
-     "price": 453.54,
-     "pct": 42.58
-    },
-    {
-     "ticker": "S",
-     "name": "SentinelOne Inc",
-     "sector": "Technology",
-     "price": 34.05,
-     "pct": 41.82
+     "price": 5.9,
+     "pct": 47.13
     },
     {
      "ticker": "ATEN",
      "name": "A10 Networks Inc",
      "sector": "Technology",
-     "price": 45.69,
-     "pct": 40.41
+     "price": 46.48,
+     "pct": 45.07
     },
     {
-     "ticker": "ZS",
-     "name": "Zscaler Inc",
+     "ticker": "PANW",
+     "name": "Palo Alto Networks Inc",
      "sector": "Technology",
-     "price": 286.19,
-     "pct": 39.12
+     "price": 496.6,
+     "pct": 40.51
+    },
+    {
+     "ticker": "S",
+     "name": "SentinelOne Inc",
+     "sector": "Technology",
+     "price": 34.32,
+     "pct": 40.14
+    },
+    {
+     "ticker": "CHTR",
+     "name": "CHARTER COMMUNICATIONS INC A",
+     "sector": "Communication Services",
+     "price": 179.18,
+     "pct": 40.07
+    },
+    {
+     "ticker": "FFIV",
+     "name": "F5 Inc",
+     "sector": "Technology",
+     "price": 448.04,
+     "pct": 39.46
+    },
+    {
+     "ticker": "ADEA",
+     "name": "Adeia Inc",
+     "sector": "Technology",
+     "price": 17.69,
+     "pct": 38.24
+    },
+    {
+     "ticker": "AXON",
+     "name": "AXON ENTERPRISE INC",
+     "sector": "Industrials",
+     "price": 423.93,
+     "pct": 37.82
+    },
+    {
+     "ticker": "P",
+     "name": "Everpure Inc",
+     "sector": "Technology",
+     "price": 139.19,
+     "pct": 37.8
+    },
+    {
+     "ticker": "NET",
+     "name": "Cloudflare Inc",
+     "sector": "Technology",
+     "price": 395.37,
+     "pct": 35.81
     },
     {
      "ticker": "CSCO",
      "name": "Cisco Systems Inc",
      "sector": "Technology",
-     "price": 131.5,
-     "pct": 38.86
+     "price": 131.09,
+     "pct": 35.42
+    },
+    {
+     "ticker": "INFQ",
+     "name": "Infleqtion Inc",
+     "sector": "Technology",
+     "price": 9.11,
+     "pct": 34.96
     }
    ],
    "losers": [
@@ -1018,141 +1018,141 @@
      "ticker": "AMBA",
      "name": "Ambarella Inc",
      "sector": "Technology",
-     "price": 34.92,
-     "pct": -40.74
+     "price": 33.23,
+     "pct": -40.19
     },
     {
      "ticker": "MEI",
      "name": "Methode Electronics Inc",
      "sector": "Technology",
-     "price": 7.63,
-     "pct": -33.3
-    },
-    {
-     "ticker": "MSTR",
-     "name": "Strategy Inc",
-     "sector": "Technology",
-     "price": 57.98,
-     "pct": -32.68
-    },
-    {
-     "ticker": "PRGS",
-     "name": "Progress Software Corp",
-     "sector": "Technology",
-     "price": 29.52,
-     "pct": -27.86
+     "price": 7.58,
+     "pct": -32.86
     },
     {
      "ticker": "PLAB",
      "name": "Photronics Inc",
      "sector": "Technology",
-     "price": 19.79,
-     "pct": -24.9
+     "price": 19.05,
+     "pct": -28.03
     },
     {
-     "ticker": "DAKT",
-     "name": "Daktronics Inc",
+     "ticker": "MSTR",
+     "name": "Strategy Inc",
      "sector": "Technology",
-     "price": 14.16,
-     "pct": -24.68
+     "price": 61.41,
+     "pct": -27.24
     },
     {
-     "ticker": "LEN",
-     "name": "LENNAR CORP A",
-     "sector": "Consumer Cyclical",
-     "price": 62.88,
-     "pct": -21.33
-    },
-    {
-     "ticker": "HRL",
-     "name": "HORMEL FOODS CORP",
-     "sector": "Consumer Defensive",
-     "price": 18.41,
-     "pct": -20.16
+     "ticker": "PRGS",
+     "name": "Progress Software Corp",
+     "sector": "Technology",
+     "price": 29.75,
+     "pct": -26.62
     },
     {
      "ticker": "PATH",
      "name": "UiPath Inc",
      "sector": "Technology",
-     "price": 9.11,
-     "pct": -18.88
+     "price": 8.99,
+     "pct": -24.07
     },
     {
-     "ticker": "APLD",
-     "name": "Applied Digital Corp",
-     "sector": "Technology",
-     "price": 11.38,
-     "pct": -18.6
-    },
-    {
-     "ticker": "LYB",
-     "name": "LYONDELLBASELL INDU",
-     "sector": "Basic Materials",
-     "price": 47.3,
-     "pct": -17.73
-    },
-    {
-     "ticker": "WSM",
-     "name": "WILLIAMS SONOMA INC",
+     "ticker": "LEN",
+     "name": "LENNAR CORP A",
      "sector": "Consumer Cyclical",
-     "price": 181.63,
-     "pct": -17.69
+     "price": 63.32,
+     "pct": -22.59
     },
     {
-     "ticker": "HUBS",
-     "name": "HubSpot Inc",
+     "ticker": "DAKT",
+     "name": "Daktronics Inc",
      "sector": "Technology",
-     "price": 160.94,
-     "pct": -16.17
-    },
-    {
-     "ticker": "BMNR",
-     "name": "Bitmine Immersion Technologies Inc",
-     "sector": "Financial Services",
-     "price": 12.73,
-     "pct": -15.46
-    },
-    {
-     "ticker": "CORZ",
-     "name": "Core Scientific Inc",
-     "sector": "Technology",
-     "price": 11.32,
-     "pct": -15.27
-    },
-    {
-     "ticker": "EBAY",
-     "name": "EBAY INC",
-     "sector": "Consumer Cyclical",
-     "price": 99.05,
-     "pct": -15.26
-    },
-    {
-     "ticker": "CRM",
-     "name": "Salesforce Inc",
-     "sector": "Technology",
-     "price": 155.35,
-     "pct": -15.01
-    },
-    {
-     "ticker": "LULU",
-     "name": "LULULEMON ATHLETICA INC",
-     "sector": "Consumer Cyclical",
-     "price": 89.94,
-     "pct": -14.77
-    },
-    {
-     "ticker": "ASAN",
-     "name": "Asana Inc",
-     "sector": "Technology",
-     "price": 7.63,
-     "pct": -14.56
+     "price": 14.37,
+     "pct": -21.65
     },
     {
      "ticker": "CRDO",
      "name": "Credo Technology Group Holding Ltd",
      "sector": "Technology",
-     "price": 100.83,
-     "pct": -14.38
+     "price": 96.99,
+     "pct": -20.8
+    },
+    {
+     "ticker": "HUBS",
+     "name": "HubSpot Inc",
+     "sector": "Technology",
+     "price": 156.91,
+     "pct": -20.64
+    },
+    {
+     "ticker": "ASAN",
+     "name": "Asana Inc",
+     "sector": "Technology",
+     "price": 7.37,
+     "pct": -20.5
+    },
+    {
+     "ticker": "HRL",
+     "name": "HORMEL FOODS CORP",
+     "sector": "Consumer Defensive",
+     "price": 18.5,
+     "pct": -19.84
+    },
+    {
+     "ticker": "KVYO",
+     "name": "Klaviyo Inc",
+     "sector": "Technology",
+     "price": 18.71,
+     "pct": -19.7
+    },
+    {
+     "ticker": "SPT",
+     "name": "Sprout Social Inc",
+     "sector": "Technology",
+     "price": 8.87,
+     "pct": -18.55
+    },
+    {
+     "ticker": "FRSH",
+     "name": "Freshworks Inc",
+     "sector": "Technology",
+     "price": 10.26,
+     "pct": -18.25
+    },
+    {
+     "ticker": "ACMR",
+     "name": "ACM Research Inc",
+     "sector": "Technology",
+     "price": 37.18,
+     "pct": -17.69
+    },
+    {
+     "ticker": "FIG",
+     "name": "Figma Inc",
+     "sector": "Technology",
+     "price": 14.11,
+     "pct": -17.49
+    },
+    {
+     "ticker": "CXM",
+     "name": "Sprinklr Inc",
+     "sector": "Technology",
+     "price": 5.53,
+     "pct": -17.09
+    },
+    {
+     "ticker": "CRM",
+     "name": "Salesforce Inc",
+     "sector": "Technology",
+     "price": 153.8,
+     "pct": -16.84
+    },
+    {
+     "ticker": "AAOI",
+     "name": "Applied Optoelectronics Inc",
+     "sector": "Technology",
+     "price": 32.34,
+     "pct": -16.43
     }
    ]
   },
@@ -1162,141 +1162,141 @@
      "ticker": "NTSK",
      "name": "Netskope Inc",
      "sector": "Technology",
-     "price": 38.73,
-     "pct": 108.79
+     "price": 39.02,
+     "pct": 110.12
     },
     {
      "ticker": "GDYN",
      "name": "Grid Dynamics Holdings Inc",
      "sector": "Technology",
-     "price": 15.81,
-     "pct": 103.21
+     "price": 15.15,
+     "pct": 96.5
     },
     {
      "ticker": "BRZE",
      "name": "Braze Inc",
      "sector": "Technology",
-     "price": 46.65,
-     "pct": 82.8
+     "price": 46.6,
+     "pct": 88.89
     },
     {
      "ticker": "ATEN",
      "name": "A10 Networks Inc",
      "sector": "Technology",
-     "price": 45.69,
-     "pct": 71.48
-    },
-    {
-     "ticker": "RPD",
-     "name": "Rapid7 Inc",
-     "sector": "Technology",
-     "price": 20.63,
-     "pct": 60.54
-    },
-    {
-     "ticker": "OSPN",
-     "name": "OneSpan Inc",
-     "sector": "Technology",
-     "price": 26.92,
-     "pct": 55.35
-    },
-    {
-     "ticker": "LSCC",
-     "name": "Lattice Semiconductor Corp",
-     "sector": "Technology",
-     "price": 190.08,
-     "pct": 55.13
-    },
-    {
-     "ticker": "TENB",
-     "name": "Tenable Holdings Inc",
-     "sector": "Technology",
-     "price": 55.64,
-     "pct": 54.94
+     "price": 46.48,
+     "pct": 79.21
     },
     {
      "ticker": "APP",
      "name": "APPLOVIN CORP",
      "sector": "Communication Services",
-     "price": 496.16,
-     "pct": 50.93
+     "price": 496.49,
+     "pct": 58.89
+    },
+    {
+     "ticker": "TENB",
+     "name": "Tenable Holdings Inc",
+     "sector": "Technology",
+     "price": 55.27,
+     "pct": 54.04
     },
     {
      "ticker": "EXTR",
      "name": "Extreme Networks Inc",
      "sector": "Technology",
-     "price": 33.15,
-     "pct": 49.93
-    },
-    {
-     "ticker": "SN",
-     "name": "SHARKNINJA INC",
-     "sector": "Consumer Cyclical",
-     "price": 253.36,
-     "pct": 49.91
+     "price": 33.2,
+     "pct": 53.42
     },
     {
      "ticker": "CHTR",
      "name": "CHARTER COMMUNICATIONS INC A",
      "sector": "Communication Services",
-     "price": 174.92,
-     "pct": 49.17
-    },
-    {
-     "ticker": "VIA",
-     "name": "Via Transportation Inc",
-     "sector": "Technology",
-     "price": 42.0,
-     "pct": 48.04
+     "price": 179.18,
+     "pct": 52.43
     },
     {
      "ticker": "APPN",
      "name": "Appian Corp",
      "sector": "Technology",
-     "price": 54.56,
-     "pct": 47.86
+     "price": 56.96,
+     "pct": 51.45
     },
     {
-     "ticker": "AMPL",
-     "name": "Amplitude Inc",
+     "ticker": "LSCC",
+     "name": "Lattice Semiconductor Corp",
      "sector": "Technology",
-     "price": 19.39,
-     "pct": 47.56
+     "price": 183.9,
+     "pct": 50.47
     },
     {
-     "ticker": "YOU",
-     "name": "Clear Secure Inc",
+     "ticker": "OSPN",
+     "name": "OneSpan Inc",
      "sector": "Technology",
-     "price": 57.14,
-     "pct": 46.8
+     "price": 26.27,
+     "pct": 49.45
+    },
+    {
+     "ticker": "RPD",
+     "name": "Rapid7 Inc",
+     "sector": "Technology",
+     "price": 19.19,
+     "pct": 49.34
+    },
+    {
+     "ticker": "PAR",
+     "name": "PAR Technology Corp",
+     "sector": "Technology",
+     "price": 20.77,
+     "pct": 49.0
     },
     {
      "ticker": "PCOR",
      "name": "Procore Technologies Inc",
      "sector": "Technology",
-     "price": 74.56,
-     "pct": 46.63
-    },
-    {
-     "ticker": "KD",
-     "name": "Kyndryl Holdings Inc",
-     "sector": "Technology",
-     "price": 17.65,
-     "pct": 46.35
-    },
-    {
-     "ticker": "AVPT",
-     "name": "AvePoint Inc",
-     "sector": "Technology",
-     "price": 19.11,
-     "pct": 45.88
+     "price": 73.56,
+     "pct": 48.61
     },
     {
      "ticker": "VERX",
      "name": "Vertex Inc",
      "sector": "Technology",
-     "price": 17.1,
-     "pct": 45.08
+     "price": 17.05,
+     "pct": 45.98
+    },
+    {
+     "ticker": "EPAM",
+     "name": "EPAM Systems Inc",
+     "sector": "Technology",
+     "price": 155.83,
+     "pct": 45.65
+    },
+    {
+     "ticker": "GPGI",
+     "name": "GPGI Inc",
+     "sector": "Industrials",
+     "price": 17.35,
+     "pct": 45.47
+    },
+    {
+     "ticker": "AVPT",
+     "name": "AvePoint Inc",
+     "sector": "Technology",
+     "price": 19.04,
+     "pct": 44.68
+    },
+    {
+     "ticker": "S",
+     "name": "SentinelOne Inc",
+     "sector": "Technology",
+     "price": 34.32,
+     "pct": 43.12
+    },
+    {
+     "ticker": "PTC",
+     "name": "PTC Inc",
+     "sector": "Technology",
+     "price": 196.43,
+     "pct": 42.95
     }
    ],
    "losers": [
@@ -1304,141 +1304,141 @@
      "ticker": "IREN",
      "name": "IREN Ltd",
      "sector": "Financial Services",
-     "price": 13.5,
-     "pct": -72.19
+     "price": 12.65,
+     "pct": -72.59
     },
     {
      "ticker": "AAOI",
      "name": "Applied Optoelectronics Inc",
      "sector": "Technology",
-     "price": 34.4,
-     "pct": -67.85
-    },
-    {
-     "ticker": "CLSK",
-     "name": "Cleanspark Inc",
-     "sector": "Financial Services",
-     "price": 5.11,
-     "pct": -66.25
+     "price": 32.34,
+     "pct": -67.99
     },
     {
      "ticker": "MSTR",
      "name": "Strategy Inc",
      "sector": "Technology",
-     "price": 57.98,
-     "pct": -65.35
+     "price": 61.41,
+     "pct": -62.0
     },
     {
      "ticker": "CIFR",
      "name": "Cipher Digital Inc",
      "sector": "Technology",
-     "price": 7.35,
-     "pct": -61.5
+     "price": 6.9,
+     "pct": -61.88
     },
     {
      "ticker": "SNDK",
      "name": "Sandisk Corp",
      "sector": "Technology",
-     "price": 91.85,
-     "pct": -61.06
+     "price": 87.32,
+     "pct": -60.17
     },
     {
      "ticker": "APLD",
      "name": "Applied Digital Corp",
      "sector": "Technology",
-     "price": 11.38,
-     "pct": -60.13
-    },
-    {
-     "ticker": "BMNR",
-     "name": "Bitmine Immersion Technologies Inc",
-     "sector": "Financial Services",
-     "price": 12.73,
-     "pct": -55.7
+     "price": 11.58,
+     "pct": -57.21
     },
     {
      "ticker": "INTC",
      "name": "Intel Corp",
      "sector": "Technology",
-     "price": 59.2,
-     "pct": -52.2
+     "price": 58.0,
+     "pct": -54.47
     },
     {
-     "ticker": "COIN",
-     "name": "COINBASE GLOBAL INC",
+     "ticker": "BMNR",
+     "name": "Bitmine Immersion Technologies Inc",
      "sector": "Financial Services",
-     "price": 96.83,
-     "pct": -51.84
-    },
-    {
-     "ticker": "ADIG",
-     "name": "ADI Global Distribution Inc",
-     "sector": "Technology",
-     "price": 10.36,
-     "pct": -50.71
-    },
-    {
-     "ticker": "SHAZ",
-     "name": "SharonAI Holdings Inc",
-     "sector": "Technology",
-     "price": 31.69,
-     "pct": -49.87
-    },
-    {
-     "ticker": "UCTT",
-     "name": "Ultra Clean Holdings Inc",
-     "sector": "Technology",
-     "price": 39.16,
-     "pct": -48.84
+     "price": 13.25,
+     "pct": -52.69
     },
     {
      "ticker": "AMBA",
      "name": "Ambarella Inc",
      "sector": "Technology",
-     "price": 34.92,
-     "pct": -47.93
+     "price": 33.23,
+     "pct": -52.43
     },
     {
-     "ticker": "ACMR",
-     "name": "ACM Research Inc",
+     "ticker": "ADIG",
+     "name": "ADI Global Distribution Inc",
      "sector": "Technology",
-     "price": 39.53,
-     "pct": -47.85
+     "price": 9.81,
+     "pct": -52.05
+    },
+    {
+     "ticker": "UCTT",
+     "name": "Ultra Clean Holdings Inc",
+     "sector": "Technology",
+     "price": 36.81,
+     "pct": -51.89
     },
     {
      "ticker": "AXTI",
      "name": "AXT Inc",
      "sector": "Technology",
-     "price": 40.7,
-     "pct": -47.68
+     "price": 36.6,
+     "pct": -51.78
+    },
+    {
+     "ticker": "ACMR",
+     "name": "ACM Research Inc",
+     "sector": "Technology",
+     "price": 37.18,
+     "pct": -51.19
+    },
+    {
+     "ticker": "COIN",
+     "name": "COINBASE GLOBAL INC",
+     "sector": "Financial Services",
+     "price": 98.23,
+     "pct": -50.69
     },
     {
      "ticker": "CRDO",
      "name": "Credo Technology Group Holding Ltd",
      "sector": "Technology",
-     "price": 100.83,
-     "pct": -47.64
+     "price": 96.99,
+     "pct": -50.51
     },
     {
      "ticker": "ICHR",
      "name": "Ichor Holdings Ltd",
      "sector": "Technology",
-     "price": 30.65,
-     "pct": -46.64
+     "price": 28.78,
+     "pct": -49.03
+    },
+    {
+     "ticker": "QBTS",
+     "name": "D-Wave Quantum Inc",
+     "sector": "Technology",
+     "price": 8.97,
+     "pct": -48.71
     },
     {
      "ticker": "MEI",
      "name": "Methode Electronics Inc",
      "sector": "Technology",
-     "price": 7.63,
-     "pct": -43.37
+     "price": 7.58,
+     "pct": -47.76
     },
     {
-     "ticker": "HUT",
-     "name": "Hut 8 Corp",
-     "sector": "Financial Services",
-     "price": 60.82,
-     "pct": -42.95
+     "ticker": "AEHR",
+     "name": "Aehr Test Systems",
+     "sector": "Technology",
+     "price": 52.64,
+     "pct": -45.97
+    },
+    {
+     "ticker": "TTMI",
+     "name": "TTM Technologies Inc",
+     "sector": "Technology",
+     "price": 69.48,
+     "pct": -45.28
     }
    ]
   }
